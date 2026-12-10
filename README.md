@@ -1,188 +1,40 @@
-# 🤖 Machine Learning — From Fundamentals to Practice
+# Linear Regression & Gradient Descent — from scratch
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Field-Machine%20Learning-blue?style=for-the-badge](https://img.shields.io/badge/Field-Machine%20Learning-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Level-Beginner%20to%20Advanced-success?style=for-the-badge](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-success?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Actively%20Learning-orange?style=for-the-badge](https://img.shields.io/badge/Status-Actively%20Learning-orange?style=for-the-badge)" /> \</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/topic-linear%20regression-blue?style=flat-square" alt="Linear regression">
+  <img src="https://img.shields.io/badge/topic-gradient%20descent-orange?style=flat-square" alt="Gradient descent">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/scikit--learn-1.4%2B-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+</p>
 
-## 📌 About This Repository
+Most material stops at `model.fit()`. This notebook builds the same models by hand — the loss, the gradient, the update rule — and then checks every from-scratch implementation against scikit-learn.
 
-Welcome to my Machine Learning learning journey!
+Everything lives in one executed notebook: **[`linear_regression_gradient_descent.ipynb`](linear_regression_gradient_descent.ipynb)**.
 
-This repository documents my journey from the mathematical foundations of Machine Learning to implementing algorithms, building models, evaluating their performance, and solving real-world problems.
+## What is inside
 
-The goal is not just to learn how algorithms work, but also to understand the mathematics behind them and how to apply them to practical problems.
+1. **Foundations** — supervised learning, problem types, the libraries involved.
+2. **Linear regression, the theory** — assumptions, ordinary least squares, and the metrics: MSE, MAE, R², adjusted R², explained variance.
+3. **Simple linear regression** — one variable, the whole workflow: split, fit, evaluate, predict a file, plot actual vs predicted, read `m` and `b` off the model.
+4. **Multiple linear regression** — coefficients, evaluation, and a hiring-salary exercise.
+5. **Categorical encoding** — dummy variables, the dummy-variable trap, `BinaryEncoder`, and `ColumnTransformer` in scikit-learn.
+6. **Train/test split** — what it protects against, and why feature scaling matters.
+7. **Gradient descent, from scratch** — batch gradient descent with early stopping and learning-rate decay, stochastic gradient descent, multi-feature gradient descent, the θ / cost-function notation, and an object-oriented `LinearRegressionScratch` class. Each one is compared with scikit-learn's `LinearRegression` or `SGDRegressor`.
+8. **Saving and loading a model** — pickle and joblib.
 
-## 🎯 Repository Objectives
+Several sections end with an exercise: Canada per-capita income, hiring salaries, car prices, and gradient descent on `test_scores.csv` against scikit-learn.
 
-- Build a strong mathematical foundation for Machine Learning.
-- Understand the core concepts and algorithms.
-- Implement Machine Learning algorithms using Python.
-- Practice data preprocessing and feature engineering.
-- Learn how to train, evaluate, and improve models.
-- Build practical projects using real-world datasets.
-- Develop problem-solving and analytical skills.
+## Run it
 
-## 🗺️ Learning Roadmap
-
-### 1. Mathematical Foundations
-
-- [ ] Linear Algebra
-
-  - Vectors and Matrices
-  - Matrix Operations
-  - Dot Product
-  - Eigenvalues and Eigenvectors
-
-- [ ] Calculus
-
-  - Derivatives
-  - Partial Derivatives
-  - Gradients
-  - Chain Rule
-
-- [ ] Probability & Statistics
-
-  - Descriptive Statistics
-  - Probability Distributions
-  - Conditional Probability
-  - Bayes' Theorem
-  - Mean and Variance
-
-### 2. Python for Machine Learning
-
-- [ ] Python Fundamentals
-- [ ] NumPy
-- [ ] Pandas
-- [ ] Matplotlib
-- [ ] Seaborn
-- [ ] Data Cleaning and Manipulation
-
-### 3. Data Preprocessing & Exploration
-
-- [ ] Exploratory Data Analysis (EDA)
-- [ ] Handling Missing Values
-- [ ] Handling Outliers
-- [ ] Data Encoding
-- [ ] Feature Scaling
-- [ ] Feature Selection
-- [ ] Train / Validation / Test Split
-
-### 4. Supervised Learning
-
-**Regression**
-
-- [ ] Simple Linear Regression
-- [ ] Multiple Linear Regression
-- [ ] Polynomial Regression
-- [ ] Regularization (Ridge & Lasso)
-
-**Classification**
-
-- [ ] Logistic Regression
-- [ ] K-Nearest Neighbors (KNN)
-- [ ] Naive Bayes
-- [ ] Decision Trees
-- [ ] Random Forest
-- [ ] Support Vector Machines (SVM)
-
-### 5. Unsupervised Learning
-
-- [ ] K-Means Clustering
-- [ ] Hierarchical Clustering
-- [ ] DBSCAN
-- [ ] Principal Component Analysis (PCA)
-- [ ] Dimensionality Reduction
-
-### 6. Model Evaluation & Optimization
-
-- [ ] Overfitting and Underfitting
-- [ ] Bias-Variance Tradeoff
-- [ ] Cross-Validation
-- [ ] Confusion Matrix
-- [ ] Accuracy, Precision, Recall & F1-Score
-- [ ] ROC Curve and AUC
-- [ ] Hyperparameter Tuning
-- [ ] Grid Search and Random Search
-
-### 7. Advanced Topics
-
-- [ ] Ensemble Learning
-- [ ] Gradient Boosting
-- [ ] XGBoost
-- [ ] LightGBM
-- [ ] Feature Engineering
-- [ ] Model Deployment
-
-## 💻 Practical Implementations
-
-This section contains practical implementations of Machine Learning algorithms, starting with mathematical implementation from scratch and progressing to professional libraries.
-
-| Algorithm           | From Scratch | Scikit-learn | Status  |
-| ------------------- | ------------ | ------------ | ------- |
-| Linear Regression   | ⬜            | ⬜            | Planned |
-| Logistic Regression | ⬜            | ⬜            | Planned |
-| KNN                 | ⬜            | ⬜            | Planned |
-| Decision Tree       | ⬜            | ⬜            | Planned |
-| Random Forest       | ⬜            | ⬜            | Planned |
-| K-Means             | ⬜            | ⬜            | Planned |
-| SVM                 | ⬜            | ⬜            | Planned |
-
-## 📂 Repository Structure
-
-```text
-Machine-Learning/
-│
-├── 01-Mathematical-Foundations/
-│   ├── Linear-Algebra/
-│   ├── Calculus/
-│   └── Probability-Statistics/
-│
-├── 02-Python-for-ML/
-│   ├── NumPy/
-│   ├── Pandas/
-│   └── Data-Visualization/
-│
-├── 03-Data-Preprocessing/
-│
-├── 04-Supervised-Learning/
-│   ├── Regression/
-│   └── Classification/
-│
-├── 05-Unsupervised-Learning/
-│
-├── 06-Model-Evaluation/
-│
-├── 07-Advanced-Machine-Learning/
-│
-├── 08-Practical-Projects/
-│
-└── README.md
+```bash
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install pandas numpy matplotlib scikit-learn jupyter
+jupyter notebook linear_regression_gradient_descent.ipynb
 ```
 
-## 🛠️ Tools & Technologies
+A few sections read small exercise CSVs (`homeprices.csv`, `hiring.csv`, `test_scores.csv`) that are not committed here; each section shows the columns it expects, so the cells run as soon as you drop those files next to the notebook.
 
-- **Programming Language:** Python
-- **Data Manipulation:** NumPy, Pandas
-- **Data Visualization:** Matplotlib, Seaborn
-- **Machine Learning:** Scikit-learn
-- **Development Environment:** Jupyter Notebook, Google Colab
-- **Version Control:** Git & GitHub
+## Author
 
-## 🧠 Learning Philosophy
-
-My approach to learning Machine Learning is based on four main principles:
-
-1. **Understand the Mathematics:** Learn the mathematical intuition behind every algorithm.
-2. **Implement from Scratch:** Build algorithms manually to understand their internal mechanisms.
-3. **Use Professional Libraries:** Apply concepts using Scikit-learn and other industry-standard tools.
-4. **Build Real Projects:** Test knowledge through practical applications and real-world datasets.
-
-## 📈 Progress
-
-This repository is continuously evolving as I learn new concepts, implement algorithms, and build projects.
-
-**The ultimate goal:** Move from understanding Machine Learning concepts to building intelligent systems that solve real-world problems.
-
----
-
-\<p align="center">
-&#x20; \<b>Learning by Understanding. Building by Practicing. Growing by Creating.\</b>
-\</p>
+**Eslam Hassan** — [GitHub](https://github.com/eslamhassan1322) · [LinkedIn](https://www.linkedin.com/in/eslam-hassan-b36a76375)
